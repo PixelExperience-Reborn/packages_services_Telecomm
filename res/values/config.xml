@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2014 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<!-- Telecomm resources that may need to be customized for different hardware or product
+    builds. -->
+<resources>
+    <!-- Determines if the current device should allow emergency numbers to be logged in the
+         call log. Some carriers require that emergency calls *not* be logged, presumably to
+         avoid the risk of accidental redialing from the call log UI.
+         The default is false. -->
+    <bool name="allow_emergency_numbers_in_call_log">false</bool>
+
+    <!-- Determine whether we want to play local DTMF tones in a call, or just let the radio/BP
+         handle playing of the tones. -->
+    <bool name="allow_local_dtmf_tones">true</bool>
+
+    <!-- Class name for the default in-call UI Service [DO NOT TRANSLATE] -->
+    <string name="incall_default_class" translatable="false">com.android.incallui.InCallServiceImpl</string>
+
+    <!-- Class name for the default main dialer activity [DO NOT TRANSLATE] -->
+    <string name="dialer_default_class" translatable="false">com.android.dialer.DialtactsActivity</string>
+
+    <!-- Flag indicating if the tty is enabled -->
+    <bool name="tty_enabled">true</bool>
+
+    <!-- Flag indicating whether audio should be routed to speaker when docked -->
+    <bool name="use_speaker_when_docked">true</bool>
+
+    <!-- Flag indicating whether allow (silence rather than reject) the incoming call if it has a
+         different source (connection service) from the existing ringing call when reaching
+         maximum ringing calls. -->
+    <bool name="silence_incoming_when_different_service_and_maximum_ringing">false</bool>
+
+    <!-- Determines if the granting of temporary location permission to the default dialer
+         during an emergency call should be allowed. -->
+    <bool name="grant_location_permission_enabled">false</bool>
+
+    <!-- When true, a simple full intensity on/off vibration pattern will be used when calls ring.
+
+         When false, the vibration effect serialized in the raw `default_ringtone_vibration_effect`
+         resource (under `frameworks/base/core/res/res/raw/`) is used. Devices should overlay this
+         value based on the type of vibration hardware they employ. -->
+    <bool name="use_simple_vibration_pattern">false</bool>
+
+    <!-- Threshold for the X+Y component of gravity needed for the device orientation to be
+         classified as being on a user's ear. -->
+    <item name="device_on_ear_xy_gravity_threshold" format="float" type="dimen">5.5</item>
+
+    <!-- Lower threshold for the Y-component of gravity needed for the device orientation to be
+         classified as being on a user's ear. If the Y-component is less than this negative value,
+         the device is probably upside-down and therefore not on a ear -->
+    <item name="device_on_ear_y_gravity_negative_threshold" format="float" type="dimen">-1</item>
+
+    <!-- When set, Telecom will attempt to bind to the {@link CallDiagnosticService} implementation
+         defined by the app with this package name. -->
+    <string name="call_diagnostic_service_package_name"></string>
+
+    <!-- When true, skip fetching quick reply response -->
+    <bool name="skip_loading_canned_text_response">false</bool>
+
+    <!-- When set, telecom will skip fetching incoming caller info for this account -->
+    <string name="skip_incoming_caller_info_account_package"></string>
+
+    <string-array name="system_bluetooth_stack_package_name" translatable="false">
+        <!-- AOSP -->
+        <item>com.android.bluetooth</item>
+        <!-- Used for internal targets -->
+        <item>com.google.android.bluetooth</item>
+    </string-array>
+
+    <!-- String array containing numbers that shouldn't be logged. Country-specific.
+         Copied from frameworks/base/core/res/res/values/config.xml -->
+    <string-array name="unloggable_phone_numbers" />
+
+    <!-- NOTE: THIS DOES NOTHING. -->
+    <bool name="enable_logcat_collection_for_all_emergency_calls">false</bool>
+
+    <!-- When true, the device is a headless dialer. -->
+    <bool name="headless_dialer">false</bool>
+
+    <!-- config the dtmf volume. -->
+    <integer name="config_dtmf_tone_volume">80</integer>
+
+    <!-- When set, telecom will bind to the LocalVoicemailService with the package name specified
+         here.  This allows the OEM to provide an on-device voicemail capability. -->
+    <string name="local_voicemail_package_name" translatable="false"></string>
+
+    <!-- Determines if Call.reject(REJECT_REASON_DECLINED) will send a declined call to local
+         voicemail or not.  Some OEMs may wish to explicitly require the user to send a call to
+         local voicemail. -->
+    <bool name="decline_sends_to_local_voicemail">true</bool>
+    <!-- The below String constants are used to publish the CRS call
+          volume settings information to the AudioManager
+          These parameters are used only if the call is CRS-->
+    <string name="config_audio_parameter_key_crs_volume" translatable="false"></string>
+    <!--
+    When CRS audio is controlled via parameters (i.e. config_audio_parameter_key_crs_volume
+    is empty), all of the following parameters for CRS control must be defined:
+     - config_crs_speech_mute_param
+     - config_crs_speech_unmute_param
+     - config_crs_mode_off_param
+     - config_crs_mode_on_param  -->
+    <string name="config_crs_speech_mute_param" translatable="false"></string>
+    <string name="config_crs_speech_unmute_param" translatable="false"></string>
+    <string name="config_crs_mode_off_param" translatable="false"></string>
+    <string name="config_crs_mode_on_param" translatable="false"></string>
+</resources>

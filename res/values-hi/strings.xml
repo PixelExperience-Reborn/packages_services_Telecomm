@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Copyright (C) 2013 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+ -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="telecommAppLabel" product="default" msgid="1825598513414129827">"फ़ोन कॉल"</string>
+    <string name="userCallActivityLabel" product="default" msgid="3605391260292846248">"फ़ोन"</string>
+    <string name="unknown" msgid="6993977514360123431">"अज्ञात"</string>
+    <string name="private_num" msgid="7971471360030811411">"निजी नंबर"</string>
+    <string name="payphone" msgid="7652075262156192657">"पे-फ़ोन"</string>
+    <string name="notification_missedCallTitle" msgid="5060387047205532974">"छूटी कॉल"</string>
+    <string name="notification_missedWorkCallTitle" msgid="6965463282259034953">"दफ़्तर का छूटा हुआ कॉल"</string>
+    <string name="notification_missedCallsTitle" msgid="3910479625507893809">"छूटी कॉल"</string>
+    <string name="notification_missedCallsMsg" msgid="5055782736170916682">"<xliff:g id="NUM_MISSED_CALLS">%s</xliff:g> छूटी कॉल"</string>
+    <string name="notification_missedCallTicker" msgid="6731461957487087769">"<xliff:g id="MISSED_CALL_FROM">%s</xliff:g> की कॉल छूटी"</string>
+    <string name="notification_missedCall_call_back" msgid="7900333283939789732">"वापस कॉल करें"</string>
+    <string name="notification_missedCall_message" msgid="4054698824390076431">"मैसेज"</string>
+    <string name="notification_disconnectedCall_title" msgid="1790131923692416928">"कॉल डिसकनेक्ट किया गया"</string>
+    <string name="notification_disconnectedCall_body" msgid="600491714584417536">"<xliff:g id="CALLER">%s</xliff:g> के साथ चल रहे कॉल को डिसकनेक्ट किया गया क्योंकि एक आपातकालीन कॉल किया जा रहा है."</string>
+    <string name="notification_disconnectedCall_generic_body" msgid="5282765206349184853">"एक आपातकालीन कॉल किया जा रहा है, इसलिए आपका कॉल डिसकनेक्ट कर दिया गया है."</string>
+    <string name="notification_audioProcessing_title" msgid="1619035039880584575">"बैकग्राउंड कॉल"</string>
+    <string name="notification_audioProcessing_body" msgid="8811420157964118913">"<xliff:g id="AUDIO_PROCESSING_APP_NAME">%s</xliff:g>, बैकग्राउंड में कॉल को प्रोसेस कर रहा है. ऐसा हो सकता है कि यह ऐप्लिकेशन आपके कॉल से ऑडियो को ऐक्सेस करके चला रहा हो."</string>
+    <string name="notification_incallservice_not_responding_title" msgid="5347557574288598548">"<xliff:g id="IN_CALL_SERVICE_APP_NAME">%s</xliff:g> ऐप्लिकेशन बंद हो गया है"</string>
+    <string name="notification_incallservice_not_responding_body" msgid="9209308270131968623">"कॉल करने के लिए, आपके डिवाइस में पहले से मौजूद फ़ोन ऐप्लिकेशन का इस्तेमाल किया गया"</string>
+    <string name="accessibility_call_muted" msgid="2968461092554300779">"कॉल म्‍यूट की गई."</string>
+    <string name="accessibility_speakerphone_enabled" msgid="555386652061614267">"स्‍पीकरफ़ोन सक्षम."</string>
+    <string name="respond_via_sms_canned_response_1" msgid="6332561460870382561">"अभी बात नहीं हो सकती. क्‍या हो रहा है?"</string>
+    <string name="respond_via_sms_canned_response_2" msgid="2052951316129952406">"मैं जल्दी ही कॉल करता हूं/करती हूं."</string>
+    <string name="respond_via_sms_canned_response_3" msgid="6656147963478092035">"मैं आपको बाद में कॉल करूंगा/करूंगी."</string>
+    <string name="respond_via_sms_canned_response_4" msgid="9141132488345561047">"अभी बात नहीं हो सकती. मुझे बाद में कॉल करेंगे?"</string>
+    <string name="respond_via_sms_setting_title" msgid="4762275482898830160">"झटपट उत्तर"</string>
+    <string name="respond_via_sms_setting_title_2" msgid="4914853536609553457">"पहले से तैयार जवाब में बदलाव करें"</string>
+    <string name="respond_via_sms_setting_summary" msgid="8054571501085436868"></string>
+    <string name="respond_via_sms_edittext_dialog_title" msgid="6579353156073272157">"झटपट उत्तर"</string>
+    <string name="respond_via_sms_confirmation_format" msgid="2619774063232350285">"<xliff:g id="PHONE_NUMBER">%s</xliff:g> पर मैसेज भेजा जा रहा है."</string>
+    <string name="respond_via_sms_failure_format" msgid="5198680980054596391">"<xliff:g id="PHONE_NUMBER">%s</xliff:g> पर मैसेज नहीं भेजा जा सका."</string>
+    <string name="enable_account_preference_title" msgid="6949224486748457976">"कॉल में इस्तेमाल होने वाले खाते"</string>
+    <string name="outgoing_call_not_allowed_user_restriction" msgid="3424338207838851646">"केवल आपातकालीन कॉल की अनुमति है."</string>
+    <string name="outgoing_call_not_allowed_no_permission" msgid="8590468836581488679">"यह ऐप्‍लिकेशन फ़ोन अनुमति के बिना आउटगोइंग कॉल नहीं कर सकता."</string>
+    <string name="outgoing_call_error_no_phone_number_supplied" msgid="7665135102566099778">"कॉल करने के लिए, मान्‍य नंबर डालें."</string>
+    <string name="duplicate_video_call_not_allowed" msgid="5754746140185781159">"इस समय कॉल नहीं जोड़ा जा सकता."</string>
+    <string name="change_default_dialer_dialog_title" msgid="5861469279421508060">"<xliff:g id="NEW_APP">%s</xliff:g> को अपना डिफ़ॉल्ट ऐप्लिकेशन बनाएं?"</string>
+    <string name="change_default_dialer_dialog_affirmative" msgid="8604665314757739550">"डिफ़ॉल्ट सेट करें"</string>
+    <string name="change_default_dialer_dialog_negative" msgid="8648669840052697821">"अभी नहीं"</string>
+    <string name="change_default_dialer_warning_message" msgid="8461963987376916114">"<xliff:g id="NEW_APP">%s</xliff:g> कॉल करने और कॉल से संबंधित सभी पहलुओं को नियंत्रित कर पाएगा. केवल उन्हीं ऐप्लिकेशन को डिफ़ॉल्ट फ़ोन ऐप्लिकेशन के रूप में सेट करना चाहिए जिन पर आप विश्वास करते हैं."</string>
+    <string name="change_default_call_screening_dialog_title" msgid="5365787219927262408">"<xliff:g id="NEW_APP">%s</xliff:g> को, कॉल स्क्रीन करने वाला अपना डिफ़ॉल्ट ऐप बनाएं?"</string>
+    <string name="change_default_call_screening_warning_message_for_disable_old_app" msgid="2039830033533243164">"<xliff:g id="OLD_APP">%s</xliff:g> अब कॉल को स्क्रीन नहीं कर पाएगा."</string>
+    <string name="change_default_call_screening_warning_message" msgid="9020537562292754269">"<xliff:g id="NEW_APP">%s</xliff:g> आपके उन कॉल करने वालों की जानकारी देख पाएगा जो आपकी संपर्क सूची में नहीं हैं और उन कॉल को ब्लॉक कर पाएगा. सिर्फ़ उन्हीं ऐप्लिकेशन को डिफ़ॉल्ट कॉल स्क्रीन करने वाले ऐप्लिकेशन के रूप में सेट करना चाहिए जिन पर आप भरोसा करते हैं."</string>
+    <string name="change_default_call_screening_dialog_affirmative" msgid="7162433828280058647">"डिफ़ॉल्ट सेट करें"</string>
+    <string name="change_default_call_screening_dialog_negative" msgid="1839266125623106342">"अभी नहीं"</string>
+    <string name="blocked_numbers" msgid="8322134197039865180">"ब्लॉक किए गए नंबर"</string>
+    <string name="blocked_numbers_msg" msgid="141985883563301785">"ब्लॉक किए गए नंबर से आपको कॉल या मैसेज नहीं मिलेंगे. आपातकालीन कॉल करने पर, कॉल अस्वीकार करने की सेटिंग अपने-आप बंद हो जाती हैं."</string>
+    <string name="block_number" msgid="3784343046852802722">"नंबर जोड़ें"</string>
+    <string name="add_blocked_number_hint" msgid="8769422085658041097">"फ़ोन नंबर"</string>
+    <string name="delete_icon_description" msgid="5335959254954774373">"अनवरोधित करें"</string>
+    <string name="blocked_numbers_butter_bar_title" msgid="582982373755950791">"अवरोधन अस्थायी रूप से बंद है"</string>
+    <string name="blocked_numbers_butter_bar_body" msgid="1261213114919301485">"आपातकालीन नंबर डायल करने या उस पर लेख संदेश भेजने के बाद, अवरोधन बंद हो जाता है ताकि आपातकालीन सेवाएं आपसे संपर्क कर सकें."</string>
+    <string name="blocked_numbers_butter_bar_button" msgid="2704456308072489793">"अभी फिर से सक्षम करें"</string>
+    <string name="toast_personal_call_msg" msgid="5817631570381795610">"कॉल करने के लिए व्यक्तिगत डायलर का उपयोग करना"</string>
+    <string name="notification_incoming_call" msgid="1233481138362230894">"<xliff:g id="CALL_FROM">%2$s</xliff:g> की ओर से <xliff:g id="CALL_VIA">%1$s</xliff:g> कॉल"</string>
+    <string name="notification_incoming_video_call" msgid="5795968314037063900">"<xliff:g id="CALL_FROM">%2$s</xliff:g> की ओर से <xliff:g id="CALL_VIA">%1$s</xliff:g> वीडियो कॉल"</string>
+    <string name="answering_ends_other_call" msgid="8653544281903986641">"उत्तर देने से आपका <xliff:g id="CALL_VIA">%1$s</xliff:g> कॉल खत्म हो जाएगा"</string>
+    <string name="answering_ends_other_calls" msgid="3702302838456922535">"उत्तर देने से आपके <xliff:g id="CALL_VIA">%1$s</xliff:g> कॉल खत्म हो जाएंगे"</string>
+    <string name="answering_ends_other_video_call" msgid="8572022039304239958">"उत्तर देने से आपका <xliff:g id="CALL_VIA">%1$s</xliff:g> वीडियो कॉल खत्म हो जाएगा"</string>
+    <string name="answering_ends_other_managed_call" msgid="4031778317409881805">"उत्तर देने से आपका जारी कॉल खत्म हो जाएगा"</string>
+    <string name="answering_ends_other_managed_calls" msgid="3974069768615307659">"उत्तर देने से आपके जारी कॉल खत्म हो जाएंगे"</string>
+    <string name="answering_ends_other_managed_video_call" msgid="1988508241432031327">"उत्तर देने से आपका जारी वीडियो कॉल खत्म हो जाएगा"</string>
+    <string name="answer_incoming_call" msgid="2045888814782215326">"उत्तर दें"</string>
+    <string name="decline_incoming_call" msgid="922147089348451310">"अस्वीकार करें"</string>
+    <string name="cant_call_due_to_no_supported_service" msgid="6720817368116820027">"कॉल नहीं किया जा सकता. अपने डिवाइस के कनेक्शन की जांच करें."</string>
+    <string name="cant_call_due_to_ongoing_call" msgid="8004235328451385493">"आपके <xliff:g id="OTHER_CALL">%1$s</xliff:g> कॉल के कारण कॉल नहीं लगाया जा सकता."</string>
+    <string name="cant_call_due_to_ongoing_calls" msgid="6379163795277824868">"आपके <xliff:g id="OTHER_CALL">%1$s</xliff:g> कॉल के कारण कॉल नहीं लगाया जा सकता."</string>
+    <string name="cant_call_due_to_ongoing_unknown_call" msgid="8243532328969433172">"किसी दूसरे ऐप्लिकेशन में कॉल के कारण कॉल नहीं लगाया जा सकता."</string>
+    <string name="notification_channel_incoming_call" msgid="5245550964701715662">"इनकमिंग कॉल"</string>
+    <string name="notification_channel_missed_call" msgid="7168893015283909012">"छूटे कॉल"</string>
+    <string name="notification_channel_call_blocking" msgid="2028807677868598710">"कॉल पर रोक"</string>
+    <string name="notification_channel_background_calls" msgid="7785659903711350506">"बैकग्राउंड कॉल"</string>
+    <string name="notification_channel_disconnected_calls" msgid="8228636543997645757">"डिसकनेक्ट किए गए कॉल"</string>
+    <string name="notification_channel_in_call_service_crash" msgid="7313237519166984267">"फ़ोन ऐप्लिकेशन जो बंद हो गए"</string>
+    <string name="notification_channel_call_streaming" msgid="5100510699787538991">"कॉल स्ट्रीमिंग"</string>
+    <string name="notification_local_voicemail_title" msgid="7886943892975348066">"वॉइसमेल"</string>
+    <string name="notification_local_voicemail_details" msgid="8462904524686541516">"<xliff:g id="APP_NAME">%1$s</xliff:g>, <xliff:g id="CALLER_NAME">%2$s</xliff:g> के कॉल का वॉइसमेल रिकॉर्ड कर रहा है."</string>
+    <string name="notification_local_voicemail_unknown_details" msgid="7688396653463660224">"<xliff:g id="APP_NAME">%1$s</xliff:g>, किसी अनजान कॉलर का वॉइसमेल रिकॉर्ड कर रहा है."</string>
+    <string name="notification_local_voicemail_public_details" msgid="7881672203714928274">"<xliff:g id="APP_NAME">%1$s</xliff:g>, किसी कॉल का वॉइसमेल रिकॉर्ड कर रहा है."</string>
+    <string name="notification_send_to_voicemail_details" msgid="5864892579891906399">"वॉइस मैसेज लेने के लिए, <xliff:g id="CALLER_NAME">%2$s</xliff:g> से आने वाले कॉल को <xliff:g id="APP_NAME">%1$s</xliff:g> पर फ़ॉरवर्ड करें."</string>
+    <string name="notification_send_to_voicemail_public_details" msgid="4874500727719949035">"वॉइस मैसेज लेने के लिए, कॉल को <xliff:g id="APP_NAME">%1$s</xliff:g> पर फ़ॉरवर्ड करें."</string>
+    <string name="send_to_voicemail" msgid="7535268790380893835">"वॉइसमेल पर भेजें"</string>
+    <string name="notification_send_to_voicemail_unknown_details" msgid="2376840328981503932">"अनजान कॉल को <xliff:g id="APP_NAME">%1$s</xliff:g> पर फ़ॉरवर्ड करें, ताकि वॉइस मैसेज लिया जा सके."</string>
+    <string name="alert_outgoing_call_null_app_name" msgid="7017268474293036850">"इस कॉल को करने से आपका इनकमिंग कॉल खत्म हो जाएगा."</string>
+    <string name="alert_redirect_outgoing_call_or_not" msgid="665409645789521636">"चुनें कि आप इस कॉल को कैसे करना चाहते हैं"</string>
+    <string name="alert_place_outgoing_call_with_redirection" msgid="5221065030959024121">"<xliff:g id="OTHER_APP">%1$s</xliff:g> का इस्तेमाल करके कॉल को दूसरे नंबर पर भेजें"</string>
+    <string name="alert_place_unredirect_outgoing_call" msgid="2467608535225764006">"मेरे फ़ोन नंबर का इस्तेमाल करके कॉल करें"</string>
+    <string name="phone_settings_call_blocking_txt" msgid="7311523114822507178">"कॉल पर रोक"</string>
+    <string name="phone_settings_number_not_in_contact_txt" msgid="2602249106007265757">"वे नंबर जो संपर्कों में नहीं हैं"</string>
+    <string name="phone_settings_number_not_in_contact_summary_txt" msgid="963327038085718969">"उन नंबरों पर रोक लगाएं, जो आपके संपर्क में मौजूद नहीं हैं"</string>
+    <string name="phone_settings_private_num_txt" msgid="6339272760338475619">"निजी"</string>
+    <string name="phone_settings_private_num_summary_txt" msgid="6755758240544021037">"अपना नंबर ज़ाहिर न करने वाले कॉलर पर रोक लगाएं"</string>
+    <string name="phone_settings_payphone_txt" msgid="5003987966052543965">"पे फ़ोन"</string>
+    <string name="phone_settings_payphone_summary_txt" msgid="3936631076065563665">"पे फ़ोन से आने वाले कॉल पर रोक लगाएं"</string>
+    <string name="phone_settings_unknown_txt" msgid="3577926178354772728">"अज्ञात"</string>
+    <string name="phone_settings_unknown_summary_txt" msgid="5446657192535779645">"अनजान कॉलर के कॉल पर रोक लगाएं"</string>
+    <string name="phone_settings_unavailable_txt" msgid="825918186053980858">"उपलब्ध नहीं है"</string>
+    <string name="phone_settings_unavailable_summary_txt" msgid="8221686031038282633">"ऐसे कॉल ब्लॉक करें जिनका नंबर उपलब्ध नहीं है"</string>
+    <string name="phone_strings_call_blocking_turned_off_notification_title_txt" msgid="2895809176537908791">"कॉल पर रोक"</string>
+    <string name="phone_strings_call_blocking_turned_off_notification_text_txt" msgid="1713632946174016619">"कॉल पर रोक लगाने की सुविधा बंद है"</string>
+    <string name="phone_strings_emergency_call_made_dialog_call_blocking_text_txt" msgid="3140411733995271126">"आपातकालीन सहायता कर्मचारी आपसे संपर्क कर सकें, इसलिए कॉल पर रोक लगाने की सुविधा बंद कर दी गई है."</string>
+    <string name="toast_emergency_can_not_pull_call" msgid="9074229465338410869">"आपातकालीन कॉल के दौरान कॉल नहीं उठाया जा सकता."</string>
+    <string name="cancel" msgid="6733466216239934756">"रद्द करें"</string>
+    <string name="back" msgid="6915955601805550206">"वापस जाएं"</string>
+    <string name="callendpoint_name_earpiece" msgid="7047285080319678594">"ईयरपीस"</string>
+    <string name="callendpoint_name_bluetooth" msgid="210210953208913172">"ब्लूटूथ"</string>
+    <string name="callendpoint_name_wiredheadset" msgid="6860787176412079742">"वायर वाला हेडसेट"</string>
+    <string name="callendpoint_name_speaker" msgid="1971760468695323189">"स्पीकर"</string>
+    <string name="callendpoint_name_streaming" msgid="2337595450408275576">"बाहरी सोर्स"</string>
+    <string name="callendpoint_name_unknown" msgid="2199074708477193852">"कोई जानकारी नहीं है"</string>
+    <string name="call_streaming_notification_body" msgid="502216105683378263">"ऑडियो को दूसरे डिवाइस पर स्ट्रीम किया जा रहा है"</string>
+    <string name="call_streaming_notification_action_hang_up" msgid="7017663335289063827">"कॉल खत्म करें"</string>
+    <string name="call_streaming_notification_action_switch_here" msgid="3524180754186221228">"यहां स्विच करें"</string>
+    <string name="callFailed_outgoing_already_present" msgid="411484560432884251">"कॉल नहीं किया जा सकता, क्योंकि पहले से ही एक अन्य कॉल कनेक्ट किया जा रहा है. कॉल का जवाब मिलने का इंतज़ार करें या नया कॉल करने से पहले, मौजूदा कॉल को डिसकनेक्ट करें."</string>
+    <string name="callFailed_too_many_calls_include_merge" msgid="2234495082825519920">"कॉल नहीं किया जा सकता, क्योंकि पहले से ही दो कॉल जारी हैं. नया कॉल करने से पहले, उनमें से किसी एक कॉल को डिसकनेक्ट करें या उन्हें कॉन्फ़्रेंस कॉल में मर्ज करें."</string>
+    <string name="callFailed_too_many_calls_exclude_merge" msgid="8616011288480453495">"कॉल नहीं किया जा सकता, क्योंकि पहले से ही दो कॉल जारी हैं. नया कॉल करने से पहले, उनमें से किसी एक कॉल को डिसकनेक्ट करें."</string>
+    <string name="callFailed_unholdable_call" msgid="7580834131274566524">"कॉल नहीं किया जा सकता, क्योंकि पहले से चल रहे कॉल को होल्ड नहीं किया जा सकता. नया कॉल करने से पहले, मौजूदा कॉल को डिसकनेक्ट करें."</string>
+    <string name="callSwapFailed_unholdable_call" msgid="4779540296319850415">"चालू कॉल को स्वैप नहीं किया जा सकता, क्योंकि इसमें होल्ड करने की सुविधा नहीं है. होल्ड पर रखी गई कॉल को चालू करने के लिए, चल रहे कॉल को डिसकनेक्ट करें."</string>
+    <string name="callFailed_already_ringing" msgid="7931232733958098270">"कॉल नहीं किया जा सकता, क्योंकि एक इनकमिंग कॉल का जवाब नहीं दिया जा रहा है. नया कॉल करने से पहले इनकमिंग कॉल का जवाब दें या उसे अस्वीकार करें."</string>
+    <string name="callFailed_reject_mmi" msgid="5219280796733595167">"किसी दूसरे खाते पर चल रहे कॉल के दौरान, इस एमएमआई कोड का इस्तेमाल नहीं किया जा सकता."</string>
+    <string name="call_hangup_fail_during_merge" msgid="4216015878956379200">"मर्ज करने की प्रोसेस के दौरान, कॉल को डिसकनेक्ट नहीं किया जा सकता."</string>
+    <string name="emergencyCall_reject_mmi" msgid="5056319534549705785">"आपातकालीन कॉल के दौरान, MMI कोड डायल नहीं किए जा सकते."</string>
+    <string name="noApplications" msgid="1703149220378476198">"कोई भी ऐप्लिकेशन यह कार्रवाई नहीं कर सकता."</string>
+    <string name="android_system_label" msgid="2730611410547215779">"Android सिस्टम"</string>
+</resources>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Copyright (C) 2013 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+ -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="telecommAppLabel" product="default" msgid="1825598513414129827">"Chamadas telefónicas"</string>
+    <string name="userCallActivityLabel" product="default" msgid="3605391260292846248">"Teléfono"</string>
+    <string name="unknown" msgid="6993977514360123431">"Descoñecido"</string>
+    <string name="private_num" msgid="7971471360030811411">"Número privado"</string>
+    <string name="payphone" msgid="7652075262156192657">"Teléfono público"</string>
+    <string name="notification_missedCallTitle" msgid="5060387047205532974">"Chamada perdida"</string>
+    <string name="notification_missedWorkCallTitle" msgid="6965463282259034953">"Chamada de traballo perdida"</string>
+    <string name="notification_missedCallsTitle" msgid="3910479625507893809">"Chamadas perdidas"</string>
+    <string name="notification_missedCallsMsg" msgid="5055782736170916682">"<xliff:g id="NUM_MISSED_CALLS">%s</xliff:g> chamadas perdidas"</string>
+    <string name="notification_missedCallTicker" msgid="6731461957487087769">"Chamada perdida de <xliff:g id="MISSED_CALL_FROM">%s</xliff:g>"</string>
+    <string name="notification_missedCall_call_back" msgid="7900333283939789732">"Devolver chamada"</string>
+    <string name="notification_missedCall_message" msgid="4054698824390076431">"Mensaxe"</string>
+    <string name="notification_disconnectedCall_title" msgid="1790131923692416928">"Chamada desconectada"</string>
+    <string name="notification_disconnectedCall_body" msgid="600491714584417536">"Desconectouse a chamada a <xliff:g id="CALLER">%s</xliff:g> porque se realizou unha chamada de emerxencia."</string>
+    <string name="notification_disconnectedCall_generic_body" msgid="5282765206349184853">"Desconectouse a chamada porque se realizou unha chamada de emerxencia."</string>
+    <string name="notification_audioProcessing_title" msgid="1619035039880584575">"Chamada seg. plano"</string>
+    <string name="notification_audioProcessing_body" msgid="8811420157964118913">"<xliff:g id="AUDIO_PROCESSING_APP_NAME">%s</xliff:g> está procesando unha chamada en segundo plano. Pode que esta aplicación acceda ao audio e o reproduza durante a chamada."</string>
+    <string name="notification_incallservice_not_responding_title" msgid="5347557574288598548">"<xliff:g id="IN_CALL_SERVICE_APP_NAME">%s</xliff:g> deixou de responder"</string>
+    <string name="notification_incallservice_not_responding_body" msgid="9209308270131968623">"Usouse a aplicación para teléfonos que ven co teu dispositivo na chamada"</string>
+    <string name="accessibility_call_muted" msgid="2968461092554300779">"Chamada silenciada"</string>
+    <string name="accessibility_speakerphone_enabled" msgid="555386652061614267">"Altofalante activado"</string>
+    <string name="respond_via_sms_canned_response_1" msgid="6332561460870382561">"Non podo falar agora. Que pasa?"</string>
+    <string name="respond_via_sms_canned_response_2" msgid="2052951316129952406">"Chámote agora."</string>
+    <string name="respond_via_sms_canned_response_3" msgid="6656147963478092035">"Chámote máis tarde."</string>
+    <string name="respond_via_sms_canned_response_4" msgid="9141132488345561047">"Non podo falar. Chámasme despois?"</string>
+    <string name="respond_via_sms_setting_title" msgid="4762275482898830160">"Respostas rápidas"</string>
+    <string name="respond_via_sms_setting_title_2" msgid="4914853536609553457">"Editar respostas rápidas"</string>
+    <string name="respond_via_sms_setting_summary" msgid="8054571501085436868"></string>
+    <string name="respond_via_sms_edittext_dialog_title" msgid="6579353156073272157">"Resposta rápida"</string>
+    <string name="respond_via_sms_confirmation_format" msgid="2619774063232350285">"Enviando mensaxe a <xliff:g id="PHONE_NUMBER">%s</xliff:g>."</string>
+    <string name="respond_via_sms_failure_format" msgid="5198680980054596391">"Non se puido enviar a mensaxe ao <xliff:g id="PHONE_NUMBER">%s</xliff:g>."</string>
+    <string name="enable_account_preference_title" msgid="6949224486748457976">"Contas de chamadas"</string>
+    <string name="outgoing_call_not_allowed_user_restriction" msgid="3424338207838851646">"Só se permiten chamadas de emerxencia."</string>
+    <string name="outgoing_call_not_allowed_no_permission" msgid="8590468836581488679">"Esta aplicación non pode facer chamadas saíntes sen permiso do teléfono."</string>
+    <string name="outgoing_call_error_no_phone_number_supplied" msgid="7665135102566099778">"Para realizar unha chamada, introduce un número válido."</string>
+    <string name="duplicate_video_call_not_allowed" msgid="5754746140185781159">"Neste momento non se pode engadir a chamada."</string>
+    <string name="change_default_dialer_dialog_title" msgid="5861469279421508060">"Establecer <xliff:g id="NEW_APP">%s</xliff:g> como aplicación de teléfono predeterminada?"</string>
+    <string name="change_default_dialer_dialog_affirmative" msgid="8604665314757739550">"Establecer como predeterminada"</string>
+    <string name="change_default_dialer_dialog_negative" msgid="8648669840052697821">"Cancelar"</string>
+    <string name="change_default_dialer_warning_message" msgid="8461963987376916114">"<xliff:g id="NEW_APP">%s</xliff:g> poderá facer chamadas e controlar todo o referente a estas. Só deberías establecer como aplicación de teléfono predeterminada aplicacións nas que confíes."</string>
+    <string name="change_default_call_screening_dialog_title" msgid="5365787219927262408">"Usar <xliff:g id="NEW_APP">%s</xliff:g> como app de filtrado de chamadas predeterminada?"</string>
+    <string name="change_default_call_screening_warning_message_for_disable_old_app" msgid="2039830033533243164">"<xliff:g id="OLD_APP">%s</xliff:g> xa non poderá filtrar chamadas."</string>
+    <string name="change_default_call_screening_warning_message" msgid="9020537562292754269">"<xliff:g id="NEW_APP">%s</xliff:g> poderá consultar a información sobre os emisores de chamadas, aínda que non figuren entre os teus contactos, así como bloquear as súas chamadas. Só deberías establecer como aplicación de filtrado de chamadas predeterminada aplicacións nas que confíes."</string>
+    <string name="change_default_call_screening_dialog_affirmative" msgid="7162433828280058647">"Establecer como predeterminada"</string>
+    <string name="change_default_call_screening_dialog_negative" msgid="1839266125623106342">"Cancelar"</string>
+    <string name="blocked_numbers" msgid="8322134197039865180">"Números bloqueados"</string>
+    <string name="blocked_numbers_msg" msgid="141985883563301785">"Non recibirás ningunha chamada nin mensaxe de texto dos números bloqueados. Cando fagas unha chamada de emerxencia, as opcións de configuración de rexeitamento desactivaranse automaticamente."</string>
+    <string name="block_number" msgid="3784343046852802722">"Engadir un número"</string>
+    <string name="add_blocked_number_hint" msgid="8769422085658041097">"Número de teléfono"</string>
+    <string name="delete_icon_description" msgid="5335959254954774373">"Desbloquear"</string>
+    <string name="blocked_numbers_butter_bar_title" msgid="582982373755950791">"O bloqueo desactivouse temporalmente"</string>
+    <string name="blocked_numbers_butter_bar_body" msgid="1261213114919301485">"Despois de facer unha chamada ou enviar unha mensaxe a un número de emerxencia, desactívase o bloqueo para garantir que os servizos de emerxencia poidan poñerse en contacto contigo."</string>
+    <string name="blocked_numbers_butter_bar_button" msgid="2704456308072489793">"Volver activar agora"</string>
+    <string name="toast_personal_call_msg" msgid="5817631570381795610">"Usando o marcador persoal para facer a chamada"</string>
+    <string name="notification_incoming_call" msgid="1233481138362230894">"Chamada de <xliff:g id="CALL_FROM">%2$s</xliff:g> a través de <xliff:g id="CALL_VIA">%1$s</xliff:g>"</string>
+    <string name="notification_incoming_video_call" msgid="5795968314037063900">"Videochamada de <xliff:g id="CALL_FROM">%2$s</xliff:g> a través de <xliff:g id="CALL_VIA">%1$s</xliff:g>"</string>
+    <string name="answering_ends_other_call" msgid="8653544281903986641">"Ao responder, finalizará a túa chamada de <xliff:g id="CALL_VIA">%1$s</xliff:g>"</string>
+    <string name="answering_ends_other_calls" msgid="3702302838456922535">"Ao responder, finalizarán as túas chamadas de <xliff:g id="CALL_VIA">%1$s</xliff:g>"</string>
+    <string name="answering_ends_other_video_call" msgid="8572022039304239958">"Ao responder, finalizará a túa videochamada de <xliff:g id="CALL_VIA">%1$s</xliff:g>"</string>
+    <string name="answering_ends_other_managed_call" msgid="4031778317409881805">"Ao responder, finalizará a túa chamada en curso"</string>
+    <string name="answering_ends_other_managed_calls" msgid="3974069768615307659">"Ao responder, finalizarán as túas chamadas en curso"</string>
+    <string name="answering_ends_other_managed_video_call" msgid="1988508241432031327">"Ao responder, finalizarán as túas videochamadas en curso"</string>
+    <string name="answer_incoming_call" msgid="2045888814782215326">"Contestar"</string>
+    <string name="decline_incoming_call" msgid="922147089348451310">"Rexeitar"</string>
+    <string name="cant_call_due_to_no_supported_service" msgid="6720817368116820027">"Non se puido facer a chamada. Revisa a conexión do dispositivo."</string>
+    <string name="cant_call_due_to_ongoing_call" msgid="8004235328451385493">"Non se pode realizar a chamada porque hai unha chamada en curso en <xliff:g id="OTHER_CALL">%1$s</xliff:g>."</string>
+    <string name="cant_call_due_to_ongoing_calls" msgid="6379163795277824868">"Non se pode realizar a chamada porque hai chamadas en curso en <xliff:g id="OTHER_CALL">%1$s</xliff:g>."</string>
+    <string name="cant_call_due_to_ongoing_unknown_call" msgid="8243532328969433172">"Non se pode realizar a chamada porque hai chamadas en curso noutra aplicación."</string>
+    <string name="notification_channel_incoming_call" msgid="5245550964701715662">"Chamadas entrantes"</string>
+    <string name="notification_channel_missed_call" msgid="7168893015283909012">"Chamadas perdidas"</string>
+    <string name="notification_channel_call_blocking" msgid="2028807677868598710">"Bloqueo de chamadas"</string>
+    <string name="notification_channel_background_calls" msgid="7785659903711350506">"Chamadas en segundo plano"</string>
+    <string name="notification_channel_disconnected_calls" msgid="8228636543997645757">"Chamadas desconectadas"</string>
+    <string name="notification_channel_in_call_service_crash" msgid="7313237519166984267">"Fallaron as aplicacións de teléfono"</string>
+    <string name="notification_channel_call_streaming" msgid="5100510699787538991">"Propagación de chamada"</string>
+    <string name="notification_local_voicemail_title" msgid="7886943892975348066">"Correo de voz"</string>
+    <string name="notification_local_voicemail_details" msgid="8462904524686541516">"<xliff:g id="APP_NAME">%1$s</xliff:g> está gravando un correo de voz para a chamada de <xliff:g id="CALLER_NAME">%2$s</xliff:g>."</string>
+    <string name="notification_local_voicemail_unknown_details" msgid="7688396653463660224">"<xliff:g id="APP_NAME">%1$s</xliff:g> está gravando o correo de voz para a chamada dun emisor descoñecido."</string>
+    <string name="notification_local_voicemail_public_details" msgid="7881672203714928274">"<xliff:g id="APP_NAME">%1$s</xliff:g> está gravando un correo de voz para unha chamada."</string>
+    <string name="notification_send_to_voicemail_details" msgid="5864892579891906399">"Envía a chamada de <xliff:g id="CALLER_NAME">%2$s</xliff:g> a <xliff:g id="APP_NAME">%1$s</xliff:g> para que colla o recado."</string>
+    <string name="notification_send_to_voicemail_public_details" msgid="4874500727719949035">"Envía a chamada a <xliff:g id="APP_NAME">%1$s</xliff:g> para que colla o recado."</string>
+    <string name="send_to_voicemail" msgid="7535268790380893835">"Enviar ao correo de voz"</string>
+    <string name="notification_send_to_voicemail_unknown_details" msgid="2376840328981503932">"Envía o emisor de chamada descoñecido a <xliff:g id="APP_NAME">%1$s</xliff:g> para que lle tome nota da mensaxe."</string>
+    <string name="alert_outgoing_call_null_app_name" msgid="7017268474293036850">"Ao facer esta chamada, finalizará a recibida."</string>
+    <string name="alert_redirect_outgoing_call_or_not" msgid="665409645789521636">"Escolle como facer esta chamada"</string>
+    <string name="alert_place_outgoing_call_with_redirection" msgid="5221065030959024121">"Redirixir a chamada con <xliff:g id="OTHER_APP">%1$s</xliff:g>"</string>
+    <string name="alert_place_unredirect_outgoing_call" msgid="2467608535225764006">"Chamar co meu número de teléfono"</string>
+    <string name="phone_settings_call_blocking_txt" msgid="7311523114822507178">"Bloqueo de chamadas"</string>
+    <string name="phone_settings_number_not_in_contact_txt" msgid="2602249106007265757">"Números que non aparezan nos contactos"</string>
+    <string name="phone_settings_number_not_in_contact_summary_txt" msgid="963327038085718969">"Bloquea números que non aparezan entre os teus contactos"</string>
+    <string name="phone_settings_private_num_txt" msgid="6339272760338475619">"Privado"</string>
+    <string name="phone_settings_private_num_summary_txt" msgid="6755758240544021037">"Bloquea os emisores de chamada que non revelen os seus números"</string>
+    <string name="phone_settings_payphone_txt" msgid="5003987966052543965">"Teléfono público"</string>
+    <string name="phone_settings_payphone_summary_txt" msgid="3936631076065563665">"Bloquea as chamadas de teléfonos públicos"</string>
+    <string name="phone_settings_unknown_txt" msgid="3577926178354772728">"Descoñecido"</string>
+    <string name="phone_settings_unknown_summary_txt" msgid="5446657192535779645">"Bloquear as chamadas de emisores non identificados"</string>
+    <string name="phone_settings_unavailable_txt" msgid="825918186053980858">"Non dispoñible"</string>
+    <string name="phone_settings_unavailable_summary_txt" msgid="8221686031038282633">"Bloquea as chamadas de números non dispoñibles"</string>
+    <string name="phone_strings_call_blocking_turned_off_notification_title_txt" msgid="2895809176537908791">"Bloqueo de chamadas"</string>
+    <string name="phone_strings_call_blocking_turned_off_notification_text_txt" msgid="1713632946174016619">"Desactivouse o bloqueo de chamadas"</string>
+    <string name="phone_strings_emergency_call_made_dialog_call_blocking_text_txt" msgid="3140411733995271126">"Desactivouse o bloqueo de chamadas parar permitir que os servizos de emerxencias se poidan poñer en contacto contigo."</string>
+    <string name="toast_emergency_can_not_pull_call" msgid="9074229465338410869">"Non se pode responder ás chamadas durante unha chamada de emerxencia."</string>
+    <string name="cancel" msgid="6733466216239934756">"Cancelar"</string>
+    <string name="back" msgid="6915955601805550206">"Volver"</string>
+    <string name="callendpoint_name_earpiece" msgid="7047285080319678594">"Auricular"</string>
+    <string name="callendpoint_name_bluetooth" msgid="210210953208913172">"Bluetooth"</string>
+    <string name="callendpoint_name_wiredheadset" msgid="6860787176412079742">"Auriculares con cable"</string>
+    <string name="callendpoint_name_speaker" msgid="1971760468695323189">"Altofalante"</string>
+    <string name="callendpoint_name_streaming" msgid="2337595450408275576">"Externo"</string>
+    <string name="callendpoint_name_unknown" msgid="2199074708477193852">"Descoñecido"</string>
+    <string name="call_streaming_notification_body" msgid="502216105683378263">"Emitindo audio noutro dispositivo"</string>
+    <string name="call_streaming_notification_action_hang_up" msgid="7017663335289063827">"Colgar"</string>
+    <string name="call_streaming_notification_action_switch_here" msgid="3524180754186221228">"Volver aquí"</string>
+    <string name="callFailed_outgoing_already_present" msgid="411484560432884251">"Non se pode facer ningunha chamada porque hai outra que se está conectando. Agarda a que se conteste a chamada ou desconéctaa antes de facer outra."</string>
+    <string name="callFailed_too_many_calls_include_merge" msgid="2234495082825519920">"Non se pode facer ningunha chamada porque xa hai dúas en curso. Para poder facer unha nova, desconecta unha desas dúas ou combínaas nunha conferencia."</string>
+    <string name="callFailed_too_many_calls_exclude_merge" msgid="8616011288480453495">"Non se pode facer ningunha chamada porque xa hai dúas en curso. Desconecta unha delas antes de facer outra."</string>
+    <string name="callFailed_unholdable_call" msgid="7580834131274566524">"Non se pode facer ningunha chamada porque hai unha que non é posible poñer en espera. Desconéctaa para poder facer unha nova."</string>
+    <string name="callSwapFailed_unholdable_call" msgid="4779540296319850415">"Non se pode intercambiar a chamada activa porque non admite a función de pór en espera. Desconecta a chamada para activar a chamada en espera."</string>
+    <string name="callFailed_already_ringing" msgid="7931232733958098270">"Non podes chamar porque te están chamando nestes momentos. Para poder facer unha chamada, primeiro tes que responder á outra ou rexeitala."</string>
+    <string name="callFailed_reject_mmi" msgid="5219280796733595167">"Este código MMI non está dispoñible para chamadas en varias contas."</string>
+    <string name="call_hangup_fail_during_merge" msgid="4216015878956379200">"Non se pode desconectar a chamada cando se está combinando."</string>
+    <string name="emergencyCall_reject_mmi" msgid="5056319534549705785">"Non se poden marcar códigos MMI durante as chamadas de emerxencia."</string>
+    <string name="noApplications" msgid="1703149220378476198">"Ningunha aplicación pode realizar esta acción."</string>
+    <string name="android_system_label" msgid="2730611410547215779">"Sistema Android"</string>
+</resources>

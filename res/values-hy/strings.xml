@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Copyright (C) 2013 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+ -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="telecommAppLabel" product="default" msgid="1825598513414129827">"Հեռախոսազանգեր"</string>
+    <string name="userCallActivityLabel" product="default" msgid="3605391260292846248">"Հեռախոս"</string>
+    <string name="unknown" msgid="6993977514360123431">"Անհայտ"</string>
+    <string name="private_num" msgid="7971471360030811411">"Փակ համար"</string>
+    <string name="payphone" msgid="7652075262156192657">"Ավտոմատ-հեռախոս"</string>
+    <string name="notification_missedCallTitle" msgid="5060387047205532974">"Բաց թողնված զանգ"</string>
+    <string name="notification_missedWorkCallTitle" msgid="6965463282259034953">"Բաց թողնված աշխատանքային զանգ"</string>
+    <string name="notification_missedCallsTitle" msgid="3910479625507893809">"Բաց թողնված զանգեր"</string>
+    <string name="notification_missedCallsMsg" msgid="5055782736170916682">"<xliff:g id="NUM_MISSED_CALLS">%s</xliff:g> բաց թողնված զանգ"</string>
+    <string name="notification_missedCallTicker" msgid="6731461957487087769">"Բաց թողնված զանգ <xliff:g id="MISSED_CALL_FROM">%s</xliff:g>-ից"</string>
+    <string name="notification_missedCall_call_back" msgid="7900333283939789732">"Հետ զանգել"</string>
+    <string name="notification_missedCall_message" msgid="4054698824390076431">"Գրել"</string>
+    <string name="notification_disconnectedCall_title" msgid="1790131923692416928">"Զանգն ընդհատվեց"</string>
+    <string name="notification_disconnectedCall_body" msgid="600491714584417536">"<xliff:g id="CALLER">%s</xliff:g>-ի հետ ընթացիկ զանգն ընդհատվեց շտապ կանչի պատճառով։"</string>
+    <string name="notification_disconnectedCall_generic_body" msgid="5282765206349184853">"Ձեր զանգն ընդհատվեց շտապ կանչի պատճառով։"</string>
+    <string name="notification_audioProcessing_title" msgid="1619035039880584575">"Ֆոնային զանգ"</string>
+    <string name="notification_audioProcessing_body" msgid="8811420157964118913">"<xliff:g id="AUDIO_PROCESSING_APP_NAME">%s</xliff:g> հավելվածը ֆոնային ռեժիմում զանգ է մշակում և կարող է զանգի ընթացքում աուդիո ֆայլ նվագարկել։"</string>
+    <string name="notification_incallservice_not_responding_title" msgid="5347557574288598548">"<xliff:g id="IN_CALL_SERVICE_APP_NAME">%s</xliff:g> հավելվածը չի արձագանքում"</string>
+    <string name="notification_incallservice_not_responding_body" msgid="9209308270131968623">"Զանգն իրականացվեց արտադրողի կողմից ձեր սարքում տեղադրված հեռախոսի հավելվածով։"</string>
+    <string name="accessibility_call_muted" msgid="2968461092554300779">"Զանգը խլացված է:"</string>
+    <string name="accessibility_speakerphone_enabled" msgid="555386652061614267">"Բարձրախոսը միացված է:"</string>
+    <string name="respond_via_sms_canned_response_1" msgid="6332561460870382561">"Հիմա չեմ կարող խոսել: Ի՞նչ կա:"</string>
+    <string name="respond_via_sms_canned_response_2" msgid="2052951316129952406">"Հիմա հետ կզանգեմ:"</string>
+    <string name="respond_via_sms_canned_response_3" msgid="6656147963478092035">"Ավելի ուշ հետ կզանգեմ։"</string>
+    <string name="respond_via_sms_canned_response_4" msgid="9141132488345561047">"Հիմա չեմ կարող խոսել, խնդրում եմ ավելի ուշ զանգել։"</string>
+    <string name="respond_via_sms_setting_title" msgid="4762275482898830160">"Արագ պատասխաններ"</string>
+    <string name="respond_via_sms_setting_title_2" msgid="4914853536609553457">"Արագ պատասխաններ"</string>
+    <string name="respond_via_sms_setting_summary" msgid="8054571501085436868"></string>
+    <string name="respond_via_sms_edittext_dialog_title" msgid="6579353156073272157">"Արագ պատասխան"</string>
+    <string name="respond_via_sms_confirmation_format" msgid="2619774063232350285">"Հաղորդագրությունն ուղարկվում է <xliff:g id="PHONE_NUMBER">%s</xliff:g> համարին։"</string>
+    <string name="respond_via_sms_failure_format" msgid="5198680980054596391">"SMS-ը չհաջողվեց ուղարկել <xliff:g id="PHONE_NUMBER">%s</xliff:g> համարին:"</string>
+    <string name="enable_account_preference_title" msgid="6949224486748457976">"Հաշիվներ զանգերի համար"</string>
+    <string name="outgoing_call_not_allowed_user_restriction" msgid="3424338207838851646">"Միայն արտակարգ իրավիճակների զանգերն են թույլատրվում:"</string>
+    <string name="outgoing_call_not_allowed_no_permission" msgid="8590468836581488679">"Առանց Հեռախոսի թույլտվության այս ծրագիրը չի կարող ելքային զանգեր կատարել:"</string>
+    <string name="outgoing_call_error_no_phone_number_supplied" msgid="7665135102566099778">"Զանգ կատարելու համար մուտքագրեք ճիշտ համար:"</string>
+    <string name="duplicate_video_call_not_allowed" msgid="5754746140185781159">"Հնարավոր չէ ևս մեկ զանգ ավելացնել այս պահին:"</string>
+    <string name="change_default_dialer_dialog_title" msgid="5861469279421508060">"Նշե՞լ <xliff:g id="NEW_APP">%s</xliff:g>-ը որպես Հեռախոսի կանխադրված հավելված:"</string>
+    <string name="change_default_dialer_dialog_affirmative" msgid="8604665314757739550">"Սահմանել որպես կանխադրված"</string>
+    <string name="change_default_dialer_dialog_negative" msgid="8648669840052697821">"Չեղարկել"</string>
+    <string name="change_default_dialer_warning_message" msgid="8461963987376916114">"<xliff:g id="NEW_APP">%s</xliff:g> հավելվածը կկատարի զանգերի հետ կապված բոլոր գործառույթները: Որպես Հեռախոսի կանխադրված հավելված նշեք միայն վստահելի հավելվածներ:"</string>
+    <string name="change_default_call_screening_dialog_title" msgid="5365787219927262408">"Դարձնե՞լ «<xliff:g id="NEW_APP">%s</xliff:g>» հավելվածը զանգերի զտման կանխադրված հավելված"</string>
+    <string name="change_default_call_screening_warning_message_for_disable_old_app" msgid="2039830033533243164">"«<xliff:g id="OLD_APP">%s</xliff:g>» հավելվածն այլևս չի կարողանա զտել զանգերը:"</string>
+    <string name="change_default_call_screening_warning_message" msgid="9020537562292754269">"«<xliff:g id="NEW_APP">%s</xliff:g>» հավելվածը կճանաչի այն մարդկանց զանգերը, ովքեր ձեր կոնտակտներում չկան, և կարգելափակի դրանք: Ընտրեք միայն վստահելի հավելվածներ՝ զանգերի զտման կանխադրված հավելված դարձնելու համար:"</string>
+    <string name="change_default_call_screening_dialog_affirmative" msgid="7162433828280058647">"Դարձնել որպես կանխադրված"</string>
+    <string name="change_default_call_screening_dialog_negative" msgid="1839266125623106342">"Չեղարկել"</string>
+    <string name="blocked_numbers" msgid="8322134197039865180">"Արգելափակված համարներ"</string>
+    <string name="blocked_numbers_msg" msgid="141985883563301785">"Արգելափակված համարներից զանգեր կամ SMS-ներ չեք ստանա։ Շտապ կանչ անելիս մերժման կարգավորումներն ավտոմատ անջատվում են։"</string>
+    <string name="block_number" msgid="3784343046852802722">"Ավելացնել համար"</string>
+    <string name="add_blocked_number_hint" msgid="8769422085658041097">"Հեռախոսահամարը"</string>
+    <string name="delete_icon_description" msgid="5335959254954774373">"Արգելահանել"</string>
+    <string name="blocked_numbers_butter_bar_title" msgid="582982373755950791">"Արգելափակումը ժամանակավորապես անջատվել է"</string>
+    <string name="blocked_numbers_butter_bar_body" msgid="1261213114919301485">"Արտակարգ իրավիճակի հեռախոսահամար հավաքելուց հետո հեռախոսի արգելափակումը կանջատվի, որպեսզի արտակարգ իրավիճակների ծառայությունները կարողանան կապվել ձեզ հետ:"</string>
+    <string name="blocked_numbers_butter_bar_button" msgid="2704456308072489793">"Նորից միացնել"</string>
+    <string name="toast_personal_call_msg" msgid="5817631570381795610">"Զանգելու նպատակով անհատական համարահավաքիչի օգտագործում"</string>
+    <string name="notification_incoming_call" msgid="1233481138362230894">"<xliff:g id="CALL_VIA">%1$s</xliff:g>-ի զանգ՝ <xliff:g id="CALL_FROM">%2$s</xliff:g>-ից"</string>
+    <string name="notification_incoming_video_call" msgid="5795968314037063900">"<xliff:g id="CALL_VIA">%1$s</xliff:g>-ի տեսազանգ՝ <xliff:g id="CALL_FROM">%2$s</xliff:g>-ից"</string>
+    <string name="answering_ends_other_call" msgid="8653544281903986641">"Եթե պատասխանեք այս զանգին, <xliff:g id="CALL_VIA">%1$s</xliff:g>-ի ընթացիկ զանգը կընդհատվի"</string>
+    <string name="answering_ends_other_calls" msgid="3702302838456922535">"Եթե պատասխանեք այս զանգին, <xliff:g id="CALL_VIA">%1$s</xliff:g>-ի ընթացիկ զանգերը կընդհատվեն"</string>
+    <string name="answering_ends_other_video_call" msgid="8572022039304239958">"Եթե պատասխանեք այս զանգին, <xliff:g id="CALL_VIA">%1$s</xliff:g>-ի ընթացիկ տեսազանգը կընդհատվի"</string>
+    <string name="answering_ends_other_managed_call" msgid="4031778317409881805">"Եթե պատասխանեք այս զանգին, ընթացիկ զանգը կընդհատվի"</string>
+    <string name="answering_ends_other_managed_calls" msgid="3974069768615307659">"Եթե պատասխանեք այս զանգին, ընթացիկ զանգերը կընդհատվեն"</string>
+    <string name="answering_ends_other_managed_video_call" msgid="1988508241432031327">"Եթե պատասխանեք այս զանգին, ընթացիկ տեսազանգը կընդհատվի"</string>
+    <string name="answer_incoming_call" msgid="2045888814782215326">"Պատասխանել"</string>
+    <string name="decline_incoming_call" msgid="922147089348451310">"Մերժել"</string>
+    <string name="cant_call_due_to_no_supported_service" msgid="6720817368116820027">"Հնարավոր չէ զանգել։ Ստուգեք սարքի միացումը։"</string>
+    <string name="cant_call_due_to_ongoing_call" msgid="8004235328451385493">"Զանգը հնարավոր չէ կատարել՝ <xliff:g id="OTHER_CALL">%1$s</xliff:g>-ի ընթացիկ զանգի պատճառով:"</string>
+    <string name="cant_call_due_to_ongoing_calls" msgid="6379163795277824868">"Զանգը հնարավոր չէ կատարել՝ <xliff:g id="OTHER_CALL">%1$s</xliff:g>-ի ընթացիկ զանգերի պատճառով:"</string>
+    <string name="cant_call_due_to_ongoing_unknown_call" msgid="8243532328969433172">"Զանգը հնարավոր չէ կատարել՝ մեկ այլ հավելվածի ընթացիկ զանգի պատճառով:"</string>
+    <string name="notification_channel_incoming_call" msgid="5245550964701715662">"Մուտքային զանգեր"</string>
+    <string name="notification_channel_missed_call" msgid="7168893015283909012">"Բաց թողնված զանգեր"</string>
+    <string name="notification_channel_call_blocking" msgid="2028807677868598710">"Զանգերի արգելափակում"</string>
+    <string name="notification_channel_background_calls" msgid="7785659903711350506">"Ֆոնային զանգեր"</string>
+    <string name="notification_channel_disconnected_calls" msgid="8228636543997645757">"Անջատված զանգեր"</string>
+    <string name="notification_channel_in_call_service_crash" msgid="7313237519166984267">"Հեռախոսի հավելվածներ, որոնց աշխատանքը սխալի պատճառով խափանվել է"</string>
+    <string name="notification_channel_call_streaming" msgid="5100510699787538991">"Զանգի հեռարձակում"</string>
+    <string name="notification_local_voicemail_title" msgid="7886943892975348066">"Ձայնային փոստ"</string>
+    <string name="notification_local_voicemail_details" msgid="8462904524686541516">"<xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածը ձայնագրում է ձայնային փոստը <xliff:g id="CALLER_NAME">%2$s</xliff:g>-ից զանգի համար։"</string>
+    <string name="notification_local_voicemail_unknown_details" msgid="7688396653463660224">"<xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածը ձայնագրում է ձայնային փոստը անհայտ զանգողից զանգի համար։"</string>
+    <string name="notification_local_voicemail_public_details" msgid="7881672203714928274">"<xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածը ձայնագրում է ձայնային փոստը զանգի համար։"</string>
+    <string name="notification_send_to_voicemail_details" msgid="5864892579891906399">"Ուղարկել <xliff:g id="CALLER_NAME">%2$s</xliff:g>-ի զանգը <xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածին՝ հաղորդագրություն թողնելու համար։"</string>
+    <string name="notification_send_to_voicemail_public_details" msgid="4874500727719949035">"Ուղարկել զանգը <xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածին՝ հաղորդագրություն թողնելու համար։"</string>
+    <string name="send_to_voicemail" msgid="7535268790380893835">"Ուղարկել ձայնային փոստին"</string>
+    <string name="notification_send_to_voicemail_unknown_details" msgid="2376840328981503932">"Ուղարկել անհայտ զանգողի զանգը <xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածին՝ հաղորդագրություն թողնելու համար։"</string>
+    <string name="alert_outgoing_call_null_app_name" msgid="7017268474293036850">"Այս զանգը կատարելու դեպքում ձեր մուտքային զանգը կընդհատվի"</string>
+    <string name="alert_redirect_outgoing_call_or_not" msgid="665409645789521636">"Ընտրեք, թե ինչպես եք ուզում կատարել այս զանգը"</string>
+    <string name="alert_place_outgoing_call_with_redirection" msgid="5221065030959024121">"Վերահասցեավորել զանգը <xliff:g id="OTHER_APP">%1$s</xliff:g> հավելվածով"</string>
+    <string name="alert_place_unredirect_outgoing_call" msgid="2467608535225764006">"Զանգել իմ հեռախոսահամարով"</string>
+    <string name="phone_settings_call_blocking_txt" msgid="7311523114822507178">"Զանգերի արգելափակում"</string>
+    <string name="phone_settings_number_not_in_contact_txt" msgid="2602249106007265757">"Կոնտակտներում չներառված համարներ"</string>
+    <string name="phone_settings_number_not_in_contact_summary_txt" msgid="963327038085718969">"Արգելափակել համարները, որոնք ձեր կոնտակտներում չկան"</string>
+    <string name="phone_settings_private_num_txt" msgid="6339272760338475619">"Փակ համարներ"</string>
+    <string name="phone_settings_private_num_summary_txt" msgid="6755758240544021037">"Արգելափակել փակ համարներից եկող զանգերը"</string>
+    <string name="phone_settings_payphone_txt" msgid="5003987966052543965">"Ավտոմատ հեռախոսներ"</string>
+    <string name="phone_settings_payphone_summary_txt" msgid="3936631076065563665">"Արգելափակել ավտոմատ հեռախոսներից եկող զանգերը"</string>
+    <string name="phone_settings_unknown_txt" msgid="3577926178354772728">"Անհայտ համարներ"</string>
+    <string name="phone_settings_unknown_summary_txt" msgid="5446657192535779645">"Արգելափակել անհայտ համարներից եկող զանգերը"</string>
+    <string name="phone_settings_unavailable_txt" msgid="825918186053980858">"Անհասանելի է"</string>
+    <string name="phone_settings_unavailable_summary_txt" msgid="8221686031038282633">"Արգելափակել զանգերը, երբ համարն անհասանելի է"</string>
+    <string name="phone_strings_call_blocking_turned_off_notification_title_txt" msgid="2895809176537908791">"Զանգերի արգելափակում"</string>
+    <string name="phone_strings_call_blocking_turned_off_notification_text_txt" msgid="1713632946174016619">"Զանգերի արգելափակումն անջատված է"</string>
+    <string name="phone_strings_emergency_call_made_dialog_call_blocking_text_txt" msgid="3140411733995271126">"Զանգերի արգելափակումն անջատվել է, որպեսզի արտակարգ ծառայությունները կարողանան ձեզ զանգել:"</string>
+    <string name="toast_emergency_can_not_pull_call" msgid="9074229465338410869">"Շտապ կանչի ժամանակ այլ զանգեր չեք կարող ընդւնել։"</string>
+    <string name="cancel" msgid="6733466216239934756">"Չեղարկել"</string>
+    <string name="back" msgid="6915955601805550206">"Հետ"</string>
+    <string name="callendpoint_name_earpiece" msgid="7047285080319678594">"Լսափող"</string>
+    <string name="callendpoint_name_bluetooth" msgid="210210953208913172">"Bluetooth"</string>
+    <string name="callendpoint_name_wiredheadset" msgid="6860787176412079742">"Լարով ականջակալ"</string>
+    <string name="callendpoint_name_speaker" msgid="1971760468695323189">"Բարձրախոս"</string>
+    <string name="callendpoint_name_streaming" msgid="2337595450408275576">"Արտաքին"</string>
+    <string name="callendpoint_name_unknown" msgid="2199074708477193852">"Անհայտ"</string>
+    <string name="call_streaming_notification_body" msgid="502216105683378263">"Աուդիոյի հեռարձակում այլ սարքում"</string>
+    <string name="call_streaming_notification_action_hang_up" msgid="7017663335289063827">"Ավարտել զանգը"</string>
+    <string name="call_streaming_notification_action_switch_here" msgid="3524180754186221228">"Անցնել այստեղ"</string>
+    <string name="callFailed_outgoing_already_present" msgid="411484560432884251">"Հնարավոր չէ զանգել, քանի որ մեկ այլ զանգ է կատարվում։ Սպասեք, մինչև բաժանորդը պատասխանի, կամ ավարտեք զանգը նախքան նորը կատարելը։"</string>
+    <string name="callFailed_too_many_calls_include_merge" msgid="2234495082825519920">"Հնարավոր չէ զանգել, քանի որ արդեն երկու ընթացիկ զանգ կա։ Նախքան նոր զանգ կատարելը ավարտեք զանգերից մեկը կամ միավորեք դրանք մեկ խմբային զանգում։"</string>
+    <string name="callFailed_too_many_calls_exclude_merge" msgid="8616011288480453495">"Հնարավոր չէ զանգել, քանի որ արդեն երկու ընթացիկ զանգ կա։ Նախքան նոր զանգ կատարելը ավարտեք զանգերից մեկը։"</string>
+    <string name="callFailed_unholdable_call" msgid="7580834131274566524">"Հնարավոր չէ զանգել, քանի որ ընթացիկ զանգը չի կարելի սպասման մեջ դնել։ Նախքան նոր զանգ կատարելը պատասխանեք ավարտեք այս զանգը։"</string>
+    <string name="callSwapFailed_unholdable_call" msgid="4779540296319850415">"Չհաջողվեց ակտիվացնել մյուս զանգը, քանի որ ընթացիկ զանգը չի աջակցում սպասման ռեժիմը։ Ավարտեք ընթացիկ զանգը, որպեսզի ակտիվացնեք սպասման մեջ գտնվող զանգը։"</string>
+    <string name="callFailed_already_ringing" msgid="7931232733958098270">"Հնարավոր չէ զանգել, քանի որ անպատասխան մուտքային զանգ կա։ Նախքան նոր զանգ կատարելը պատասխանեք մուտքային զանգին կամ մերժեք այն։"</string>
+    <string name="callFailed_reject_mmi" msgid="5219280796733595167">"Այս MMI կոդը հասանելի չէ մի քանի հաշիվների օգտագործմամբ զանգերի համար։"</string>
+    <string name="call_hangup_fail_during_merge" msgid="4216015878956379200">"Միավորման ժամանակ զանգը հնարավոր չէ անջատել։"</string>
+    <string name="emergencyCall_reject_mmi" msgid="5056319534549705785">"Շտապ կանչի ընթացքում MMI կոդերի հավաքումը հնարավոր չէ։"</string>
+    <string name="noApplications" msgid="1703149220378476198">"Ոչ մի հավելված չի կարող կատարել այս գործողությունը:"</string>
+    <string name="android_system_label" msgid="2730611410547215779">"Android համակարգ"</string>
+</resources>
